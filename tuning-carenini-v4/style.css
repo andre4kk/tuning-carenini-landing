@@ -1,0 +1,50 @@
+@font-face{font-family:T;src:url(/font/titoli.woff2) format("woff2");font-display:swap}
+@font-face{font-family:B;src:url(/font/testo.woff2) format("woff2");font-display:swap}
+:root{--g:#ffcf00;--n:#181a1b;--c:#fff;--f:#eef0f1;--t:#181a1b}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font:1.08rem/1.65 B,system-ui,sans-serif;background:var(--c);color:var(--t)}
+h1,h2,h3,.logo,.num{font-family:T,Impact,sans-serif;font-style:italic;font-weight:800;line-height:1;text-transform:uppercase}
+a{color:inherit}:focus-visible{outline:3px solid #2b7cff;outline-offset:2px}
+.w{max-width:72rem;margin:auto;padding:0 1.25rem}
+header{position:sticky;top:0;z-index:5;background:var(--n);color:#fff;border-bottom:4px solid var(--g)}
+header .w{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;justify-content:space-between;align-items:center;padding-block:.8rem}
+.logo{font-size:1.8rem;text-decoration:none}
+nav a{margin-right:1rem;text-decoration:none;font-size:.95rem}nav a:hover{color:var(--g)}
+.car{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;position:relative;border:0;padding:0;background:repeating-linear-gradient(115deg,#2b2e30 0 40px,#25282a 40px 80px);color:#aab;font:inherit}
+.slide>span{position:absolute;right:1rem;top:1rem;font-size:.8rem}
+.slide.ok>span{display:none}
+.hero .slide{height:min(78vh,42rem)}
+.over{position:absolute;inset:auto 0 0;padding:6rem 0 4.5rem;background:linear-gradient(transparent,#000d);color:#fff;pointer-events:none}
+.over a{pointer-events:auto}
+h1{font-size:clamp(3.2rem,10vw,7.5rem)}h2{font-size:clamp(2.4rem,6vw,3.8rem);margin-bottom:1.5rem}
+.btn{display:inline-block;background:var(--g);color:#181a1b;padding:.8rem 1.6rem;margin-top:1.2rem;font-weight:700;text-decoration:none;transform:skew(-10deg)}
+.ctl{position:absolute;right:1rem;bottom:1rem;display:flex;gap:.4rem;align-items:center;color:#fff}
+.ctl button{width:2.8rem;height:2.8rem;background:var(--g);color:#181a1b;border:0;font-size:1.3rem;cursor:pointer}
+.ctl output{background:var(--n);padding:.5rem .7rem;font-size:.9rem}
+section{padding:4.5rem 0}.grigio{background:var(--f)}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2.5rem}
+.serv div{border-top:6px solid var(--n);padding-top:1rem}h3{font-size:1.9rem;margin-bottom:.5rem}
+.gal .slide{flex-basis:min(85%,30rem);height:22rem;margin-right:1rem;cursor:zoom-in}
+.gal .ctl{position:static;justify-content:flex-end;margin-top:1rem;color:#fff}
+.storia{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:2rem;align-items:center}
+.num{font-size:clamp(7rem,20vw,14rem);background:var(--g);color:#181a1b;text-align:center;padding:1rem;transform:rotate(-2deg)}
+.contatti{background:var(--g);color:#181a1b}.contatti .btn{background:#181a1b;color:#fff;margin-right:.8rem}
+footer{background:var(--n);color:#fff;padding:2.5rem 0;font-size:.9rem}
+dialog{border:0;padding:0;background:#000;width:min(94vw,70rem);height:80vh;margin:auto}
+dialog::backdrop{background:#000e}
+dialog div{height:100%;background:center/contain no-repeat}
+dialog button{position:absolute;top:.5rem;right:.5rem;padding:.6rem 1rem;background:var(--g);border:0;cursor:pointer}
+.doc{max-width:48rem}.doc h2{font-size:1.8rem;margin:2rem 0 .6rem}.doc ul,.doc p{margin-bottom:1rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.cookie{position:fixed;left:1rem;right:1rem;bottom:1rem;max-width:30rem;z-index:10;background:#fff;color:#181a1b;border:3px solid #181a1b;border-top:8px solid var(--g);padding:1.2rem 3rem 1.2rem 1.2rem}
+.cookie[hidden]{display:none}.cookie .x{position:absolute;top:.3rem;right:.5rem;background:none;border:0;font-size:1.8rem;cursor:pointer}
+.cookie .btn{border:0;font:inherit;font-weight:700;cursor:pointer;margin-top:.8rem}
+.link{background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+:root{--c:#111315;--f:#1a1d20;--t:#e8e6e1;--n:#08090a;--g:#e9b800}
+.serv div{border-color:var(--g)}
+.contatti{background:#08090a;color:var(--t);border-top:6px solid var(--g)}
+.contatti .btn{background:var(--g);color:#111315}
+.cookie{background:#1a1d20;color:var(--t);border-color:#3a3f44;border-top-color:var(--g)}
+.cookie .x{color:var(--t)}.cookie .btn{color:#111315}
